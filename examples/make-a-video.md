@@ -10,18 +10,23 @@ You say:
 
 What happens:
 
-- `video-production` runs the whole job and keeps the gates:
-  brief, budget, takes, verdicts.
+- `video-production` runs the whole job. Intake first, then
+  the gates in order: plan, rights and budget, per-clip,
+  assembly, delivery.
 - `story-and-shots` turns the idea into beats with timings.
 - `cinematic-direction` picks the camera size, the one move per
   shot, and names the light source.
 - `character-consistency` freezes the courier's description and
-  sheet, pasted word for word into every prompt.
+  sheet. For text-to-video shots it is pasted word for word
+  into every prompt. For image-to-video, the reference image
+  carries the identity, and the prompt adds motion plus
+  Preserve notes instead of redescribing the face.
 - `video-prompt-craft` writes the shot spec. If Muse Video 2 is
   the backend, `muse-video-2` adds its rules: state the duration,
   quote dialogue once, price the clip before generating.
-- `video-qa` checks frames, joins and the last two seconds
-  before anyone calls it done.
+- `video-qa` watches each clip end to end, with sound, then
+  checks frames, joins and the last two seconds before anyone
+  calls it done.
 - `assembly-and-delivery` stitches, subtitles and exports at
   native size. No upscale dressed up as quality.
 

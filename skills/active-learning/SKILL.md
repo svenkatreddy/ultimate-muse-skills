@@ -10,8 +10,8 @@ more effort is needed.
 
 ## The loop
 
-1. Check memory first. Half of all new problems were solved
-   last month and forgotten. Search before researching.
+1. Check memory first. The problem may already have been
+   solved and forgotten. Search before researching.
 2. Name the gap in one line. A tool, a fact, a permission, a
    format. Vague stuckness searches badly.
 3. Find a proven method. Official docs first, then a maintained
@@ -19,7 +19,10 @@ more effort is needed.
    thing. A method with no evidence is a guess with confidence.
 4. Explain before applying. What the method is, what it
    touches, what it costs, where it can break. The user's yes
-   comes before installs, payments and account changes.
+   comes before installs, payments, account changes, and any
+   write, delete, send or post the method would make. A newly
+   learned method never mutates the user's data or publishes
+   anything on its own authority.
 5. Try it small, on the real thing. Check the result, not the
    exit code. Small first means failure is cheap and legible.
 6. Save what worked. The problem, the method, the steps, the

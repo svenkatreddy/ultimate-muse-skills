@@ -18,9 +18,11 @@ That is the whole setup. No accounts, no cookies, no config.
 ## Then ask for things
 
 > "Check this post out. Anything worth stealing for our repo?"
-> https://x.com/someone/status/1234567890
+> https://x.com/<handle>/status/<post-id>
 
-The post and its comments get read without logging in. Every
+The post and its comments get read through public channels,
+without logging in, and if a channel is blocked you hear that
+plainly instead of getting a guess. Every
 tool it names gets checked on its own: licence, last commit,
 what the code does. You get a verdict per item. Use it, borrow
 the concept, or skip it.

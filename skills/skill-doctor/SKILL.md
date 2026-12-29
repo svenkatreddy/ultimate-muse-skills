@@ -11,8 +11,12 @@ them.
 ## The scan
 
 ```bash
-python3 scripts/health.py <folder>
+python3 skills/skill-doctor/scripts/health.py <folder>
 ```
+
+Run it from the pack root, or use the path where this skill is
+installed. The script sits in this skill's own `scripts/`
+folder.
 
 It looks for:
 

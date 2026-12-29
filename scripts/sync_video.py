@@ -46,11 +46,19 @@ def main():
         if (folder / "SKILL.md").is_file():
             shutil.copytree(folder, SKILLS / folder.name)
             names.append(folder.name)
+    # Keep the old date when nothing changed, so re-running the
+    # sync on a later day does not dirty the manifest. The
+    # publish check depends on this being deterministic.
+    synced = date.today().isoformat()
+    if MANIFEST.is_file():
+        previous = json.loads(MANIFEST.read_text())
+        if previous.get("version") == version and previous.get("skills") == names:
+            synced = previous.get("synced", synced)
     manifest = {
         "package": "universal-video-skills",
         "version": version,
         "skills": names,
-        "synced": date.today().isoformat(),
+        "synced": synced,
     }
     MANIFEST.write_text(json.dumps(manifest, indent=2) + "\n")
     print(f"synced {len(names)} video skills from universal-video-skills {version}")

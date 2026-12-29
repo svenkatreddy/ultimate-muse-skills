@@ -7,8 +7,8 @@ You say:
 
 What happens:
 
-1. Memory gets checked first. Half of all new problems were
-   solved last month and forgotten.
+1. Memory gets checked first. The problem may already have
+   been solved and forgotten.
 2. The gap gets named in one line. A tool, a fact, a permission.
    Vague stuckness searches badly.
 3. A proven method gets found: official docs first, then a

@@ -10,17 +10,24 @@ You cannot manage what you cannot list.
 ## Inventory
 
 ```bash
-python3 scripts/inventory.py <skills-folder>
+python3 skills/skill-manager/scripts/inventory.py <skills-folder>
 ```
+
+Run it from the pack root, or use the path where this skill is
+installed. The script sits in this skill's own `scripts/`
+folder.
 
 Run it against every place skills live: the workspace custom
 skills, the home skills folder, any project skills folder. The
 report names each skill, its size, whether it ships code, and
-whether its description mentions keys, tokens or payment.
+whether its instruction file mentions keys, tokens or payment
+anywhere in the text. That flag is a rough heuristic, not a
+finding.
 
-Usage is reported as unknown unless there is a real call log.
-File timestamps are not usage. Inventing a number would be
-worse than saying so.
+Usage is always reported as unknown. There is no call log, so
+unused skills cannot be detected from this report. File
+timestamps are not usage. Inventing a number would be worse
+than saying so.
 
 ## Reading the report
 

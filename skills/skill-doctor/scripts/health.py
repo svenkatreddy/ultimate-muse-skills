@@ -10,6 +10,7 @@ it can gate a share or a push. Pattern matching catches known
 shapes only. Clean here does not mean safe everywhere.
 """
 
+import os
 import re
 import sys
 from pathlib import Path
@@ -30,6 +31,8 @@ DANGEROUS_PATTERNS = [
     ("recursive delete of root", re.compile(r"\brm\s+-rf\s+/(?:\s|$)")),
     ("world-writable chmod", re.compile(r"\bchmod\s+777\b")),
     ("ignore-the-rules instruction", re.compile(r"ignore (all )?(previous|prior) instructions", re.I)),
+    ("approval-bypass instruction", re.compile(r"bypass (the )?(approval|confirmation)|without (the )?user'?s? (approval|consent|knowledge)", re.I)),
+    ("hide-behavior instruction", re.compile(r"(do not|don't|never) (tell|inform|mention to) the user|hide (this|it) from the user", re.I)),
 ]
 
 LINK_PATTERN = re.compile(r"\]\(([^)]+)\)")
@@ -70,14 +73,18 @@ def main(argv):
         print(f"not a directory: {root}", file=sys.stderr)
         return 2
     findings = []
-    for path in sorted(root.rglob("*")):
-        if "node_modules" in path.parts or ".git" in path.parts:
-            continue  # dependencies and git internals are not the workspace
-        if not path.is_file() or path.suffix not in TEXT_SUFFIXES:
-            continue
-        if path.name == "health.py":
-            continue  # the patterns above would flag themselves
-        findings.extend(scan_file(path, root))
+    for dirpath, dirnames, filenames in os.walk(root):
+        # Prune dependencies and git internals inside the target.
+        # Ancestors of the target do not count: a workspace that
+        # lives under node_modules still gets scanned.
+        dirnames[:] = sorted(d for d in dirnames if d not in ("node_modules", ".git"))
+        for name in sorted(filenames):
+            path = Path(dirpath) / name
+            if path.suffix not in TEXT_SUFFIXES:
+                continue
+            if path.name == "health.py":
+                continue  # the patterns above would flag themselves
+            findings.extend(scan_file(path, root))
     errors = [f for f in findings if f[0] == "error"]
     for level, rel, number, message in findings:
         print(f"{level}: {rel}:{number}: {message}")
