@@ -38,6 +38,7 @@ jobs:
         run: |
           python3 scripts/sync_video.py
           git diff --exit-code -- skills video-sync.json
+          test -z "$(git ls-files --others --exclude-standard -- skills)"
       - name: Run the smoke test
         run: npm test
       - name: Show what will be published
