@@ -45,9 +45,12 @@ if it is not obvious. No AI trails: no em dashes, no generated-by
 footers, no bot co-authors. One PR per concern. Small diffs.
 Read your own diff before pushing.
 
-## The video pack is synced, not edited here
+## The video skills come from npm, not from edits here
 
-`skills/video/` is a copy of universal-video-skills. Fix video
-skills in that repo, then run `scripts/sync_video.py` against a
-checkout and commit the result with its manifest. Editing the
-copy here guarantees drift.
+The twelve video skills in `skills/` are a copy of the
+universal-video-skills npm package, pinned to an exact version
+in `package.json`. Fix video skills in that repo, publish, bump
+the pin here, run `npm install` and `scripts/sync_video.py`, and
+commit the result with `video-sync.json`. Editing the copy here
+guarantees drift, and the publish workflow fails if the copy and
+the dependency disagree.

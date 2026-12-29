@@ -1,5 +1,30 @@
 # Changelog
 
+## Unreleased
+
+- Every concept from the original eight tools is now its own
+  skill: x-research, web-reach, active-learning, skill-scout,
+  prompt-library, skill-manager and skill-doctor, next to the
+  router and the twelve video skills. Twenty skills, one
+  install, each triggering on its own. The router references
+  they replaced are gone.
+- README rewritten for the person installing: install first,
+  then the sentences you can say, with examples. How it works
+  moved to the bottom where maintainers look for it.
+- Video skills flattened into `skills/` next to the router, so
+  each of the twelve is discoverable and triggers on its own.
+  The router now names the apt skill per job instead of sending
+  everything through video-production.
+- universal-video-skills is now a pinned npm dependency. The
+  sync script copies from `node_modules` and records the version
+  in `video-sync.json`.
+- Publish workflow: version tags publish to npm with provenance
+  through trusted publishing, after checking the tag, the
+  vendored skills and the smoke test.
+- Examples folder with eight worked jobs, each starting with
+  the sentence a user would actually say, and the same examples
+  in short form in the README.
+
 ## 0.1.0 (2026-12-29)
 
 First release.
