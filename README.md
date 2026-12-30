@@ -18,7 +18,7 @@ That is the whole setup. No accounts, no cookies, no config.
 ## Then ask for things
 
 > "Check this post out. Anything worth stealing for our repo?"
-> https://x.com/<handle>/status/<post-id>
+> `https://x.com/<handle>/status/<post-id>`
 
 The post and its comments get read through public channels,
 without logging in, and if a channel is blocked you hear that

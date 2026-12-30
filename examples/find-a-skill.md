@@ -19,6 +19,10 @@ What happens:
    and baked-in defaults.
 4. You get a short list with plain verdicts: install, install
    with parts stripped, run once read-only, or skip, and why.
+   Read-only means a real boundary, not a promise: no network,
+   no credentials in reach, a throwaway folder, and the exact
+   command approved first. Untrusted code in a normal session
+   is not a trial, it is an install with extra steps.
 5. If one goes in, the exact audited commit gets pinned and
    recorded, with how to roll back. Updates get re-audited.
 

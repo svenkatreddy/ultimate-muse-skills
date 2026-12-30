@@ -3,7 +3,7 @@
 You say:
 
 > Check this post out. Anything worth stealing for our repo?
-> https://x.com/<handle>/status/<post-id>
+> `https://x.com/<handle>/status/<post-id>`
 
 (The link above is a placeholder shape. Send a real one.)
 

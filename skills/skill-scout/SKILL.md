@@ -49,7 +49,10 @@ collection licence does not clear every item inside it.
 ## Verdicts
 
 One of four, said plainly: install, install with parts stripped,
-run once read-only, or skip. With reasons.
+run once read-only, or skip. With reasons. Read-only needs a
+real execution boundary: no network, no credentials in reach,
+a throwaway folder, and the exact command approved first.
+Without that boundary the verdict is skip, not trial.
 
 Installing needs the user's explicit approval for that named
 source and scope. An audit verdict is advice, not permission,

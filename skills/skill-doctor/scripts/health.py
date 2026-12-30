@@ -80,7 +80,7 @@ def main(argv):
         dirnames[:] = sorted(d for d in dirnames if d not in ("node_modules", ".git"))
         for name in sorted(filenames):
             path = Path(dirpath) / name
-            if path.suffix not in TEXT_SUFFIXES:
+            if not path.is_file() or path.suffix not in TEXT_SUFFIXES:
                 continue
             if path.name == "health.py":
                 continue  # the patterns above would flag themselves
