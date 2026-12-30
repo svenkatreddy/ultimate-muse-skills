@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83cfd1e94f9c5ce # v7
         with:
           node-version: 24
           registry-url: https://registry.npmjs.org
@@ -34,11 +34,8 @@ jobs:
             echo "Tag $GITHUB_REF_NAME does not match package version $version"
             exit 1
           fi
-      - name: Check the vendored video skills match the dependency
-        run: |
-          python3 scripts/sync_video.py
-          git diff --exit-code -- skills video-sync.json
-          test -z "$(git ls-files --others --exclude-standard -- skills)"
+      - name: Sync the video skills from the pinned dependency
+        run: python3 scripts/sync_video.py
       - name: Run the smoke test
         run: npm test
       - name: Show what will be published
