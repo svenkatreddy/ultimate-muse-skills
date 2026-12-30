@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Six more skills from the categories people actually install:
+  human-writing, code-review, debugging, plan-first,
+  meeting-actions and data-cleanup. 26 skills total.
+- ultimate-muse is now the master skill: one front door that
+  routes every ask to the apt skill and holds the rules.
+- README cut down to install, things to say, and what is
+  inside. Simple enough to read in a minute.
+
 - Every concept from the original eight tools is now its own
   skill: x-research, web-reach, active-learning, skill-scout,
   prompt-library, skill-manager and skill-doctor, next to the
