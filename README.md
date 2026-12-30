@@ -91,7 +91,7 @@ Full worked examples, with what happens next, are in
 
 ## What is inside
 
-26 skills in four groups:
+26 skills in five groups:
 
 - **Research**: x-research, web-reach, active-learning
 - **Work**: human-writing, plan-first, meeting-actions,

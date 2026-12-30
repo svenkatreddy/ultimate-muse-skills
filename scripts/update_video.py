@@ -22,6 +22,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def version_tuple(version):
+    # Plain x.y.z only. Anything fancier is a human decision.
+    parts = version.split(".")
+    if len(parts) != 3 or not all(p.isdigit() for p in parts):
+        raise SystemExit(f"unexpected version shape: {version}")
+    return tuple(int(p) for p in parts)
+
+
 def run(*args):
     print("+", " ".join(args))
     subprocess.run(args, cwd=ROOT, check=True)
@@ -35,8 +43,8 @@ def main():
         cwd=ROOT, capture_output=True, text=True, check=True,
     ).stdout.strip()
     print(f"pinned {pinned}, latest on npm {latest}")
-    if latest == pinned:
-        print("already latest, nothing to do")
+    if version_tuple(latest) <= version_tuple(pinned):
+        print("pin is already at or ahead of latest, nothing to do")
         return 0
     run("npm", "install", "--ignore-scripts", "--save-exact",
         f"universal-video-skills@{latest}")

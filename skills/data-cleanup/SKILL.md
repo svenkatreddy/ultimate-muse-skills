@@ -15,8 +15,10 @@ Data from elsewhere is guilty until checked.
    the weird rows: totals mixed into data, headers repeated,
    dates in three formats.
 3. Check for duplicates, missing values and values that
-   cannot be right: negative ages, prices of zero, dates in
-   the future.
+   cannot be right for this domain: negative ages, dates
+   before the business existed. Zero prices and future dates
+   are valid in some data, so plausibility rules come from
+   the domain, not from habit.
 
 ## Cleaning
 
