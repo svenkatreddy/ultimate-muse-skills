@@ -1,57 +1,69 @@
 #!/usr/bin/env python3
-"""Sync the bundled video skills from a universal-video-skills checkout.
+"""Refresh the bundled video skills from the npm dependency.
 
-Usage: python3 scripts/sync_video.py <path-to-checkout>
+Usage: npm install && python3 scripts/sync_video.py
 
-The video skills live in their own repo and keep their own
-releases. This pack carries a copy so one install gets
-everything. Copying by hand is how the two drift apart, so the
-copy happens here, from a named checkout, and the commit it came
-from lands in skills/video/SYNC.json.
+universal-video-skills is a real npm package, so this pack
+depends on it the normal way instead of copying files out of a
+git checkout. The dependency is pinned to an exact version in
+package.json. This script copies its skills next to ours, flat,
+so every video skill is discoverable on its own, and records
+what it copied in video-sync.json.
+
+The copy stays in git because installing from GitHub does not
+run npm install. The dependency is the source of truth, the copy
+is a build artifact, and this script is how the two stay equal.
 """
 
 import json
 import shutil
-import subprocess
 import sys
 from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TARGET = ROOT / "skills" / "video"
+SOURCE = ROOT / "node_modules" / "universal-video-skills"
+SKILLS = ROOT / "skills"
+MANIFEST = ROOT / "video-sync.json"
 
 
-def git_head(checkout):
-    result = subprocess.run(
-        ["git", "-C", str(checkout), "rev-parse", "HEAD"],
-        capture_output=True, text=True)
-    if result.returncode != 0:
-        raise SystemExit(f"cannot read git HEAD in {checkout}: {result.stderr.strip()}")
-    return result.stdout.strip()
-
-
-def main(argv):
-    if len(argv) != 2:
-        print(__doc__.strip(), file=sys.stderr)
+def main():
+    package_file = SOURCE / "package.json"
+    if not package_file.is_file():
+        print("node_modules/universal-video-skills not found. "
+              "Run npm install first.", file=sys.stderr)
         return 2
-    source = Path(argv[1]) / "skills"
-    if not source.is_dir():
-        print(f"no skills folder in {argv[1]}", file=sys.stderr)
-        return 2
-    commit = git_head(Path(argv[1]))
-    if TARGET.exists():
-        shutil.rmtree(TARGET)
-    shutil.copytree(source, TARGET)
+    version = json.loads(package_file.read_text())["version"]
+    old = []
+    if MANIFEST.is_file():
+        old = json.loads(MANIFEST.read_text()).get("skills", [])
+    for name in old:
+        target = SKILLS / name
+        if target.is_dir():
+            shutil.rmtree(target)
+    names = []
+    for folder in sorted((SOURCE / "skills").iterdir()):
+        if (folder / "SKILL.md").is_file():
+            shutil.copytree(folder, SKILLS / folder.name)
+            names.append(folder.name)
+    # Keep the old date when nothing changed, so re-running the
+    # sync on a later day does not dirty the manifest. The
+    # publish check depends on this being deterministic.
+    synced = date.today().isoformat()
+    if MANIFEST.is_file():
+        previous = json.loads(MANIFEST.read_text())
+        if previous.get("version") == version and previous.get("skills") == names:
+            synced = previous.get("synced", synced)
     manifest = {
-        "source": "https://github.com/svenkatreddy/universal-video-skills",
-        "commit": commit,
-        "synced": date.today().isoformat(),
+        "package": "universal-video-skills",
+        "version": version,
+        "skills": names,
+        "synced": synced,
     }
-    (TARGET / "SYNC.json").write_text(json.dumps(manifest, indent=2) + "\n")
-    count = len(list(TARGET.rglob("SKILL.md")))
-    print(f"synced {count} video skills from {commit[:7]}")
+    MANIFEST.write_text(json.dumps(manifest, indent=2) + "\n")
+    print(f"synced {len(names)} video skills from universal-video-skills {version}")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv))
+    sys.exit(main())

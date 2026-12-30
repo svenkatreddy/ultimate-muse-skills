@@ -1,0 +1,47 @@
+name: Publish
+
+# Tag a release to publish: git tag v0.1.0, push the tag.
+# Publishing uses npm trusted publishing, so there is no token in
+# this repo. The trusted publisher on npm must name this repo and
+# this workflow file, with direct publish allowed.
+# Actions are pinned to commit SHAs because this job holds
+# id-token write and publish authority. Mutable tags do not.
+
+"on":
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+      - name: Install the pinned dependency
+        run: npm ci --ignore-scripts
+      - name: Check the tag matches the package version
+        run: |
+          version=$(node -p "require('./package.json').version")
+          if [ "v$version" != "$GITHUB_REF_NAME" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match package version $version"
+            exit 1
+          fi
+      - name: Check the vendored video skills match the dependency
+        run: |
+          python3 scripts/sync_video.py
+          git diff --exit-code -- skills video-sync.json
+          test -z "$(git ls-files --others --exclude-standard -- skills)"
+      - name: Run the smoke test
+        run: npm test
+      - name: Show what will be published
+        run: npm pack --dry-run
+      - name: Publish to npm
+        run: npm publish --provenance --access public

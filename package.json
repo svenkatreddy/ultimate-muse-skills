@@ -1,1 +1,40 @@
-{"author":"Smarty (https://github.com/svenkatreddy)","description":"One install for Muse and other Agent Skills clients: research, learning, skill discovery, prompt discipline and skill health checks, plus the full universal video skills pack.","engines":{"node":">=18"},"files":["skills/","scripts/","README.md","CHANGELOG.md","LICENSE"],"homepage":"https://github.com/svenkatreddy/ultimate-muse-skills","keywords":["ai","agent-skills","muse","research","video-generation","prompt-engineering","skill-audit"],"license":"MIT","name":"ultimate-muse-skills","repository":{"type":"git","url":"https://github.com/svenkatreddy/ultimate-muse-skills.git"},"version":"0.1.0"}
+{
+  "author": "Smarty (https://github.com/svenkatreddy)",
+  "description": "Install once, then just ask. Twenty agent skills in one pack: research, learning, skill safety, prompts and the full video pack.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "skills/",
+    "scripts/",
+    "examples/",
+    "video-sync.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/svenkatreddy/ultimate-muse-skills",
+  "keywords": [
+    "ai",
+    "agent-skills",
+    "muse",
+    "research",
+    "video-generation",
+    "prompt-engineering",
+    "skill-audit"
+  ],
+  "license": "MIT",
+  "name": "ultimate-muse-skills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/svenkatreddy/ultimate-muse-skills.git"
+  },
+  "version": "0.1.0",
+  "dependencies": {
+    "universal-video-skills": "0.3.1"
+  },
+  "scripts": {
+    "test": "bash scripts/smoke-test.sh",
+    "sync-video": "python3 scripts/sync_video.py"
+  }
+}
