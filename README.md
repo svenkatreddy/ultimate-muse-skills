@@ -6,6 +6,26 @@ One master skill that gives your agent research, writing,
 coding help, planning, meetings, data cleanup, video making,
 and the good sense to check before it installs anything.
 
+## Why this exists
+
+Every day a new skill shows up. Some are great. Some are a
+marketing funnel with a SKILL.md attached. Some ask for your
+cookies. Some were good last month and quietly went bad, or
+just stopped being maintained. Keeping up is a job by itself,
+and most people did not sign up for it.
+
+So we do that job. We curate the skills in this pack: read
+them, cut the bad parts, pin the versions, and decide what
+gets added, updated or removed. When something better shows
+up, it goes through review before it reaches you. When
+something rots, it comes out.
+
+You install once. After that you just ask for what you want,
+and the master skill picks the right skill for the job from
+context. Research a post, clean a spreadsheet, fix a PR,
+make a clip. You do not need to know which skill does what,
+or whether it is still safe this week. That part is on us.
+
 ## Install
 
 ```bash

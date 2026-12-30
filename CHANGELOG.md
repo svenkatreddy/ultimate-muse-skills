@@ -7,6 +7,8 @@
   meeting-actions and data-cleanup. 26 skills total.
 - ultimate-muse is now the master skill: one front door that
   routes every ask to the apt skill and holds the rules.
+- README tells the story: new skills every day, some rot,
+  we curate and pin, the master skill picks from context.
 - README cut down to install, things to say, and what is
   inside. Simple enough to read in a minute.
 - Video skills are no longer copied into this repo. They are
