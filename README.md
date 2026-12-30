@@ -53,8 +53,12 @@ Say what failed. Write like a human. Test before claiming.
 ## For maintainers
 
 Video skills come from the universal-video-skills npm package,
-pinned in `package.json`. Refresh with `npm install` then
-`python3 scripts/sync_video.py`. Do not edit the copies here.
+pinned in `package.json`. Dependabot checks weekly for a newer
+version and opens a PR. To update by hand, run
+`python3 scripts/update_video.py`: it pulls the latest,
+syncs the copy and runs the tests. Review the diff before
+committing. Do not edit the copies here, and never update at
+install time. People get the audited pin.
 
 Releases publish to npm from a version tag through trusted
 publishing. Run tests with `npm test`.

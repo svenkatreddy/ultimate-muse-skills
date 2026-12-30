@@ -9,6 +9,10 @@
   routes every ask to the apt skill and holds the rules.
 - README cut down to install, things to say, and what is
   inside. Simple enough to read in a minute.
+- Updates stay reviewed: Dependabot checks weekly for a newer
+  universal-video-skills, and scripts/update_video.py pulls
+  the latest, syncs and tests in one step. Installs always
+  get the audited pin, never a surprise latest.
 
 - Every concept from the original eight tools is now its own
   skill: x-research, web-reach, active-learning, skill-scout,
