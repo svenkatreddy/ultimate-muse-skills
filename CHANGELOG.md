@@ -9,6 +9,10 @@
   routes every ask to the apt skill and holds the rules.
 - README cut down to install, things to say, and what is
   inside. Simple enough to read in a minute.
+- Video skills are no longer copied into this repo. They are
+  locked as an npm dependency and synced in at test and
+  release time, so the published package has all 26 skills
+  and the repo shows a dependency, not a copy.
 - Updates stay reviewed: Dependabot checks weekly for a newer
   universal-video-skills, and scripts/update_video.py pulls
   the latest, syncs and tests in one step. Installs always

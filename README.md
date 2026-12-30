@@ -52,13 +52,14 @@ Say what failed. Write like a human. Test before claiming.
 
 ## For maintainers
 
-Video skills come from the universal-video-skills npm package,
-pinned in `package.json`. Dependabot checks weekly for a newer
-version and opens a PR. To update by hand, run
-`python3 scripts/update_video.py`: it pulls the latest,
-syncs the copy and runs the tests. Review the diff before
-committing. Do not edit the copies here, and never update at
-install time. People get the audited pin.
+Video skills are not copied into this repo. They come from
+the universal-video-skills npm package, locked to an exact
+version in `package.json`, and get synced in at test and
+release time. The published package contains all 26 skills.
+Dependabot checks weekly for a newer version and opens a PR.
+To update by hand, run `python3 scripts/update_video.py`.
+Review the version bump before merging. Installs always get
+the audited pin, never a surprise latest.
 
 Releases publish to npm from a version tag through trusted
 publishing. Run tests with `npm test`.

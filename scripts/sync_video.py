@@ -10,9 +10,10 @@ package.json. This script copies its skills next to ours, flat,
 so every video skill is discoverable on its own, and records
 what it copied in video-sync.json.
 
-The copy stays in git because installing from GitHub does not
-run npm install. The dependency is the source of truth, the copy
-is a build artifact, and this script is how the two stay equal.
+The copy is gitignored. This repo depends on the package, it
+does not re-publish its files as its own. Test and release
+workflows run this sync so the published package contains
+all 26 skills at the locked version.
 """
 
 import json
