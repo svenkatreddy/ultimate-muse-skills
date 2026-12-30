@@ -36,20 +36,58 @@ That is it. No accounts, no cookies, no config.
 
 ## Try saying
 
-- "Check this post out. Anything worth stealing?"
-- "What are people saying about this on Reddit and GitHub?"
-- "Someone sent me this skill. Install it if it is good."
-- "Rewrite this so it sounds like a person wrote it."
-- "Check the comments on this PR and fix the valid ones."
-- "This export keeps failing. Figure out why."
-- "Turn these meeting notes into actions with owners."
-- "Clean this spreadsheet and tell me what changed."
-- "Make a 30 second vertical clip. A courier crosses a night
-  market in the rain."
-- "What skills do I have installed? Anything risky?"
+You do not pick a skill. Say what you want, the master skill
+routes it. A few real asks:
 
-You do not pick a skill. The master skill routes your ask to
-the right one. Full examples in `examples/`.
+**Research**
+- "Check this post out. Anything worth stealing?"
+- "What are people saying about this launch on Reddit,
+  GitHub and X? Links, not vibes."
+- "Read this repo properly. Is it safe to install, and is
+  the licence actually what the README claims?"
+
+**Skills, handled for you**
+- "Someone sent me this skill. Install it if it is good,
+  tell me why if it is not."
+- "Find me a skill for invoices. Check it before you
+  suggest it."
+- "What skills do I have installed? Anything stale or
+  risky?"
+- "Health-check my setup. Read-only, change nothing."
+
+**Writing**
+- "Rewrite this so it sounds like a person wrote it. Keep
+  my meaning, cut the slop."
+- "Draft the reply, plain and human. No corporate voice."
+
+**Coding**
+- "Plan this feature first. Push back if the scope is
+  silly."
+- "Check the review comments on this PR. Fix the valid
+  ones, prove the rest wrong."
+- "This export fails every Friday. Find the real cause,
+  not a workaround."
+
+**Everyday work**
+- "Turn these meeting notes into decisions and actions
+  with owners and dates."
+- "Clean this spreadsheet. Keep the original, tell me
+  every row you changed and why."
+
+**Video**
+- "Make a 30 second vertical clip. A courier crosses a
+  night market in the rain, neon reflections, no dialogue."
+- "Same character as last time, new scene. Keep her face
+  and outfit identical."
+- "Check this cut frame by frame. Anything broken before
+  I publish?"
+
+**Learning**
+- "I keep getting stuck on this kind of problem. Learn the
+  method, then teach it back to me simply."
+
+Full worked examples, with what happens next, are in
+`examples/`.
 
 ## What is inside
 
