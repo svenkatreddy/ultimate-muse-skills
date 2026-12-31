@@ -31,7 +31,7 @@
   },
   "version": "0.1.0",
   "dependencies": {
-    "universal-video-skills": "0.3.1"
+    "universal-video-skills": "0.4.0"
   },
   "scripts": {
     "test": "bash scripts/smoke-test.sh",

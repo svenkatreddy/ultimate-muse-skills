@@ -1,6 +1,6 @@
 {
   "package": "universal-video-skills",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "skills": [
     "assembly-and-delivery",
     "character-consistency",
@@ -15,5 +15,5 @@
     "video-prompt-craft",
     "video-qa"
   ],
-  "synced": "2026-12-29"
+  "synced": "2026-12-31"
 }
