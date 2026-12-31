@@ -39,4 +39,4 @@ jobs:
           }
           JSON
           echo "Placeholder. The real release follows through trusted publishing." > README.md
-          npm publish --access public
+          npm stage publish --access public
