@@ -1,6 +1,6 @@
 {
   "author": "Smarty (https://github.com/svenkatreddy)",
-  "description": "Install once, then just ask. Twenty agent skills in one pack: research, learning, skill safety, prompts and the full video pack.",
+  "description": "Install once, then just ask. One master skill that gives your agent research, writing, coding help, video making, and the good sense to check before it installs anything.",
   "engines": {
     "node": ">=18"
   },
@@ -31,7 +31,7 @@
   },
   "version": "0.1.0",
   "dependencies": {
-    "universal-video-skills": "0.3.1"
+    "universal-video-skills": "0.4.0"
   },
   "scripts": {
     "test": "bash scripts/smoke-test.sh",

@@ -1,11 +1,30 @@
 # ultimate-muse-skills
 
-Install once. Then just ask.
+Install once, then just ask.
 
-Twenty skills for Muse and other agents, in one install:
-research, learning, skill safety, prompts, and the full video
-pack. You do not pick skills. You say what you want done, and
-the apt skill picks itself up.
+One master skill that gives your agent research, writing,
+coding help, planning, meetings, data cleanup, video making,
+and the good sense to check before it installs anything.
+
+## Why this exists
+
+Every day a new skill shows up. Some are great. Some are a
+marketing funnel with a SKILL.md attached. Some ask for your
+cookies. Some were good last month and quietly went bad, or
+just stopped being maintained. Keeping up is a job by itself,
+and most people did not sign up for it.
+
+So we do that job. We curate the skills in this pack: read
+them, cut the bad parts, pin the versions, and decide what
+gets added, updated or removed. When something better shows
+up, it goes through review before it reaches you. When
+something rots, it comes out.
+
+You install once. After that you just ask for what you want,
+and the master skill picks the right skill for the job from
+context. Research a post, clean a spreadsheet, fix a PR,
+make a clip. You do not need to know which skill does what,
+or whether it is still safe this week. That part is on us.
 
 ## Install
 
@@ -13,130 +32,104 @@ the apt skill picks itself up.
 npx skills add svenkatreddy/ultimate-muse-skills
 ```
 
-That is the whole setup. No accounts, no cookies, no config.
+That is it. No accounts, no cookies, no config.
 
-## Then ask for things
+## Try saying
 
-> "Check this post out. Anything worth stealing for our repo?"
-> `https://x.com/<handle>/status/<post-id>`
+You do not pick a skill. Say what you want, the master skill
+routes it. A few real asks:
 
-The post and its comments get read through public channels,
-without logging in, and if a channel is blocked you hear that
-plainly instead of getting a guess. Every
-tool it names gets checked on its own: licence, last commit,
-what the code does. You get a verdict per item. Use it, borrow
-the concept, or skip it.
-([example](examples/research-an-x-post.md))
+**Research**
+- "Check this post out. Anything worth stealing?"
+- "What are people saying about this launch on Reddit,
+  GitHub and X? Links, not vibes."
+- "Read this repo properly. Is it safe to install, and is
+  the licence actually what the README claims?"
 
-> "What are people saying about this library on Reddit, YouTube
-> and GitHub?"
+**Skills, handled for you**
+- "Someone sent me this skill. Install it if it is good,
+  tell me why if it is not."
+- "Find me a skill for invoices. Check it before you
+  suggest it."
+- "What skills do I have installed? Anything stale or
+  risky?"
+- "Health-check my setup. Read-only, change nothing."
 
-One research job across all of them, safest channel first, with
-dates checked. Old advice gets flagged as old.
-([example](examples/research-across-platforms.md))
+**Writing**
+- "Rewrite this so it sounds like a person wrote it. Keep
+  my meaning, cut the slop."
+- "Draft the reply, plain and human. No corporate voice."
 
-> "Someone sent me this skill repo. Install it if it is good."
+**Coding**
+- "Plan this feature first. Push back if the scope is
+  silly."
+- "Check the review comments on this PR. Fix the valid
+  ones, prove the rest wrong."
+- "This export fails every Friday. Find the real cause,
+  not a workaround."
 
-The instruction file and the code get read before anything
-runs. Cookies, tokens, hidden behavior and baked-in personal
-defaults all count against it. If it goes in, the audited
-commit gets pinned.
-([example](examples/audit-a-skill-before-installing.md))
+**Everyday work**
+- "Turn these meeting notes into decisions and actions
+  with owners and dates."
+- "Clean this spreadsheet. Keep the original, tell me
+  every row you changed and why."
 
-> "Find me a skill for turning meetings into action items."
+**Video**
+- "Make a 30 second vertical clip. A courier crosses a
+  night market in the rain, neon reflections, no dialogue."
+- "Same character as last time, new scene. Keep her face
+  and outfit identical."
+- "Check this cut frame by frame. Anything broken before
+  I publish?"
 
-Candidates get found, then audited the same way, and checked
-against what your agent already does. Popularity alone never
-wins.
-([example](examples/find-a-skill.md))
+**Learning**
+- "I keep getting stuck on this kind of problem. Learn the
+  method, then teach it back to me simply."
 
-> "The export keeps failing and I have never done this before."
+Full worked examples, with what happens next, are in
+`examples/`.
 
-Memory first, then a proven method, explained before it gets
-applied, tried small, and saved so the same wall never costs
-twice.
-([example](examples/get-unstuck-and-remember-it.md))
+## What is inside
 
-> "What skills do I actually have installed? Anything risky?"
+26 skills in five groups:
 
-One skill lists them. Another scans for leaked secrets and
-dangerous instructions, masked in the report. Nothing gets
-deleted without your say-so.
-([example](examples/health-check-your-skills.md))
+- **Research**: x-research, web-reach, active-learning
+- **Work**: human-writing, plan-first, meeting-actions,
+  data-cleanup, prompt-library
+- **Code**: code-review, debugging
+- **Skills**: skill-scout, skill-manager, skill-doctor
+- **Video**: twelve skills from story to export, including
+  muse-video-2 and Veo through Google Flow
 
-> "Make a 30 second vertical clip. A courier crosses a night
-> market in the rain."
+Plus `ultimate-muse`, the master skill that ties them together.
 
-The video skills split the job: story, camera, character,
-prompt, QA, assembly. The ones the job needs, not all twelve.
-([example](examples/make-a-video.md))
-
-> "This repo has 132 ready-made prompts. Grab the good ones."
-
-The structure gets borrowed, the text does not. Creators get
-credited, the marketing funnel gets left alone.
-([example](examples/use-a-prompt-library.md))
-
-More in `examples/`. Every example starts with the sentence you
-would actually say.
-
-## What you get
-
-| Skill | Ask it for |
-| --- | --- |
-| ultimate-muse | Anything vague. It routes to the apt skill. |
-| x-research | X posts and threads, read without an account |
-| web-reach | Research across GitHub, YouTube, Reddit, feeds, web |
-| active-learning | Getting unstuck on something new |
-| skill-scout | Finding skills, auditing them before install |
-| prompt-library | Prompt collections, used without copying |
-| skill-manager | What is installed, what overlaps |
-| skill-doctor | Leaked secrets, dangerous instructions, bloat |
-| video-production | A whole video job, start to finish |
-| story-and-shots | Beats and shot lists |
-| cinematic-direction | Camera, lighting, blocking |
-| video-prompt-craft | Writing the generation prompt |
-| character-consistency | Same character across shots |
-| dialogue-and-audio | Dialogue, voice, music, subtitles |
-| model-adapters | Which video model, what it costs |
-| muse-video-2 | Muse Video 2 jobs |
-| muse-google-veo-web | Veo through Google Flow |
-| editing-existing-footage | Cutting footage you already have |
-| video-qa | Whether a clip is good enough to ship |
-| assembly-and-delivery | Stitching and exporting the final cut |
-
-## The short version of the rules
+## The rules
 
 Read-only first. No cookies by default. Audit before install.
-Say what failed. Write like a human, keep the code simple, test
-before claiming.
+Say what failed. Write like a human. Test before claiming.
 
 ## For maintainers
 
-The twelve video skills come from
-[universal-video-skills](https://github.com/svenkatreddy/universal-video-skills)
-on npm, pinned to an exact version in `package.json`.
-`npm install` then `python3 scripts/sync_video.py` refreshes
-the copies in `skills/` and records the version in
-`video-sync.json`. Do not edit the copies here.
+Video skills are not copied into this repo. They come from
+the universal-video-skills npm package, locked to an exact
+version in `package.json`, and get synced in at test and
+release time. The published package contains all 26 skills.
+Dependabot checks weekly for a newer version and opens a PR.
+To update by hand, run `python3 scripts/update_video.py`.
+Review the version bump before merging. Installs always get
+the audited pin, never a surprise latest.
 
-Releases publish to npm from a version tag. Bump the version,
-merge to main, tag it, push the tag. The workflow checks the
-tag, the vendored skills and the smoke test, then publishes
-with provenance through trusted publishing.
-
-Run the tests with `npm test`.
+Releases publish to npm from a version tag through trusted
+publishing. Run tests with `npm test`.
 
 ## Acknowledgments
 
-The shape of this pack owes a debt to community work on Muse
-skills: login-free X reading, cross-platform research routing,
-active learning loops, skill scouting, prompt libraries, video
-prompt craft, skill management and workspace health checks.
-Those projects proved the needs were real. This pack rewrites
-the concepts in its own words and cuts the parts that did not
-survive an audit: cookie-based reading by default, copied prompt
-dumps, account-resale links, forced global rules.
+Community skill projects proved these needs were real:
+login-free X reading, cross-platform research, active
+learning, skill scouting, prompt libraries, video prompt
+craft, skill management and workspace health checks. This pack
+rewrites the concepts in its own words and cuts what did not
+survive an audit.
 
 ## License
 

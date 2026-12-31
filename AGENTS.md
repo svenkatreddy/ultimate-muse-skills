@@ -47,11 +47,11 @@ Read your own diff before pushing.
 
 ## The video skills come from npm, not from edits here
 
-The twelve video skills in `skills/` are a copy of the
-universal-video-skills npm package, pinned to an exact version
-in `package.json`. Fix video skills in that repo, publish, bump
-the pin here, run `npm install` and
-`python3 scripts/sync_video.py`, and
-commit the result with `video-sync.json`. Editing the copy here
-guarantees drift, and the publish workflow fails if the copy and
-the dependency disagree.
+The twelve video skills are not in this repo. They come from
+the universal-video-skills npm package, locked to an exact
+version in `package.json`, and `scripts/sync_video.py` copies
+them into `skills/` at test and release time. The synced
+folders are gitignored. Fix video skills in that repo, publish,
+then bump the pin here. Never commit the synced copies: this
+repo depends on the package, it does not re-publish its files
+as its own.

@@ -1,0 +1,29 @@
+name: Test
+
+# Runs on every PR, including Dependabot bumps. A dependency
+# update that has not synced the vendored skills fails the
+# smoke test, which is the point: sync, review, then merge.
+
+"on":
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+      - name: Sync the video skills from the pinned dependency
+        run: |
+          python3 scripts/sync_video.py
+          git diff --exit-code -- video-sync.json
+      - run: npm test

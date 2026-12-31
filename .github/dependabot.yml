@@ -1,0 +1,13 @@
+# Weekly check for a newer universal-video-skills on npm.
+# Dependabot opens the PR. A human reviews the diff, runs
+# python3 scripts/sync_video.py, and merges. Nothing updates
+# itself, and nobody installing this pack gets a surprise.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 1
+    commit-message:
+      prefix: deps
