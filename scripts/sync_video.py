@@ -13,7 +13,7 @@ what it copied in video-sync.json.
 The copy is gitignored. This repo depends on the package, it
 does not re-publish its files as its own. Test and release
 workflows run this sync so the published package contains
-all 73 skills at the locked version.
+muse-video-2, core sync brings the rest to 73 at the locked version.
 """
 
 import json
@@ -44,6 +44,8 @@ def main():
             shutil.rmtree(target)
     names = []
     for folder in sorted((SOURCE / "skills").iterdir()):
+        if folder.name != "muse-video-2":
+            continue
         if (folder / "SKILL.md").is_file():
             shutil.copytree(folder, SKILLS / folder.name)
             names.append(folder.name)

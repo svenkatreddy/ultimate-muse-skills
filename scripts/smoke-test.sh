@@ -50,7 +50,7 @@ manifest = json.load(open(root / "video-sync.json"))
 package = json.load(open(root / "package.json"))
 assert manifest["package"] == "universal-video-skills", manifest
 assert manifest["version"] == package["dependencies"]["universal-video-skills"], manifest
-assert len(manifest["skills"]) == 12, manifest
+assert manifest["skills"] == ["muse-video-2"], manifest
 for name in manifest["skills"]:
     assert (root / "skills" / name / "SKILL.md").is_file(), name
 PY
