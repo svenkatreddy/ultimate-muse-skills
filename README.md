@@ -121,8 +121,8 @@ Full worked examples, with what happens next, are in
   budget-planning, image-prompting, logo-design, algorithmic-art
 - **Skills**: skill-scout, skill-manager, skill-doctor,
   skill-creator
-- **Video**: twelve skills from story to export, including
-  muse-video-2 and Veo through Google Flow
+- **Video**: eleven skills from story to export, including
+  muse-video-2, plus ten shared video skills from core
 
 Plus `ultimate-muse`, the master skill that ties them together.
 

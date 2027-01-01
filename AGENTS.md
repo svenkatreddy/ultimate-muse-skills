@@ -47,7 +47,8 @@ Read your own diff before pushing.
 
 ## The video skills come from npm, not from edits here
 
-The twelve video skills are not in this repo. They come from
+Shared skills come from ultimate-ai-skills core, pinned exact.
+Only muse-video-2 comes from
 the universal-video-skills npm package, locked to an exact
 version in `package.json`, and `scripts/sync_video.py` copies
 them into `skills/` at test and release time. The synced

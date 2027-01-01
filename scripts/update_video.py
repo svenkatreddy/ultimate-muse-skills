@@ -48,6 +48,7 @@ def main():
         return 0
     run("npm", "install", "--ignore-scripts", "--save-exact",
         f"universal-video-skills@{latest}")
+    run(sys.executable, "scripts/sync_core.py")
     run(sys.executable, "scripts/sync_video.py")
     run("npm", "test")
     print(f"updated to {latest}. Review the diff, then commit "

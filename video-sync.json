@@ -1,19 +1,8 @@
 {
   "package": "universal-video-skills",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "skills": [
-    "assembly-and-delivery",
-    "character-consistency",
-    "cinematic-direction",
-    "dialogue-and-audio",
-    "editing-existing-footage",
-    "model-adapters",
-    "muse-google-veo-web",
-    "muse-video-2",
-    "story-and-shots",
-    "video-production",
-    "video-prompt-craft",
-    "video-qa"
+    "muse-video-2"
   ],
-  "synced": "2026-12-31"
+  "synced": "2027-01-01"
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- Shared skills now come from ultimate-ai-skills core 1.0.0,
+  pinned exact and synced at release. This repo keeps the
+  Muse layer: ultimate-muse and muse-video-2. 73 total.
+
 ## 1.1.0
 
 - Three more from the trending boards: codebase-architecture,
