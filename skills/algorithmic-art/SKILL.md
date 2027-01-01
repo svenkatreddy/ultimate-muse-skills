@@ -1,6 +1,6 @@
 ---
 name: algorithmic-art
-description: Generate art with code: patterns, fractals, flow fields, generative posters. Use when the artwork should be reproducible.
+description: "Generate art with code: patterns, fractals, flow fields, generative posters. Use when the artwork should be reproducible."
 ---
 
 # Algorithmic Art

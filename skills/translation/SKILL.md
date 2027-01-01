@@ -5,4 +5,5 @@ description: Translate with meaning and tone intact. Use for documents, UI strin
 
 # Translation
 
-Translate the intent, not word by word. Keep names, numbers and formatting exact. Flag idioms and terms with no clean equivalent. For UI, respect length limits and placeholders.
+Translate the intent, not word by word. Keep names exact. Numbers, dates and currency convert to
+the target locale format, values unchanged. Flag idioms and terms with no clean equivalent. For UI, respect length limits and placeholders.

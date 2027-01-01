@@ -5,4 +5,5 @@ description: Fetch current library documentation before coding against it. Use w
 
 # Docs Context
 
-Prefer official docs for the exact version in the project. Check changelogs for breaking changes. Cite the page used. If docs and code disagree, trust a small running test over both.
+Prefer official docs for the exact version in the project. Check changelogs for breaking changes. Cite the page used. If docs and code disagree, test the exact behavior in question and check the version
+contract, one passing path proves only that path.

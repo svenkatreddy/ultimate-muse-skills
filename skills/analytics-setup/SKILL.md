@@ -5,4 +5,5 @@ description: Set up product analytics that answer questions. Use when deciding w
 
 # Analytics Setup
 
-Track events tied to decisions, not everything clickable. Names consistent, properties typed. Privacy first: collect less, say what is collected. Dashboards answer one question each.
+Track events tied to decisions, not everything clickable. Names consistent, properties typed. Privacy first: collect less, get consent where required,
+offer opt-out and deletion, say what is collected. Dashboards answer one question each.
