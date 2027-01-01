@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
 
 - Thirty-seven more skills chosen from what people actually
   install: planning, documents, building software, growth
