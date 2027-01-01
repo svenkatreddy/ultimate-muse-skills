@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Seven creative studio skills: canvas-design, ui-ux-design,
+  threejs-web, gif-maker, web-assets, shadcn-ui and
+  web-artifacts. 33 skills total. Remotion stays out on
+  licence grounds, HyperFrames covers that job cleanly.
+
 - Six more skills from the categories people actually install:
   human-writing, code-review, debugging, plan-first,
   meeting-actions and data-cleanup. 26 skills total.

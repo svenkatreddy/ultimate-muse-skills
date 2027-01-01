@@ -28,6 +28,16 @@ Code:
 - Reviewing a PR or checking its comments: `../code-review/SKILL.md`
 - Something is broken: `../debugging/SKILL.md`
 
+Design and building:
+- Poster, cover, social card, artwork file: `../canvas-design/SKILL.md`
+- Interface direction, palette, type, template look:
+  `../ui-ux-design/SKILL.md`
+- Interactive 3D on a web page: `../threejs-web/SKILL.md`
+- Small looping GIF: `../gif-maker/SKILL.md`
+- Favicons, app icons, social previews: `../web-assets/SKILL.md`
+- React components with shadcn/ui: `../shadcn-ui/SKILL.md`
+- Calculator, demo, one-file web tool: `../web-artifacts/SKILL.md`
+
 Skills themselves:
 - Finding a skill, or auditing one before it installs:
   `../skill-scout/SKILL.md`
