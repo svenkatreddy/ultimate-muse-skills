@@ -38,7 +38,7 @@ def main():
     old = []
     if MANIFEST.is_file():
         old = json.loads(MANIFEST.read_text()).get("skills", [])
-    stale = ["assembly-and-delivery","character-consistency","cinematic-direction","dialogue-and-audio","editing-existing-footage","model-adapters","muse-google-veo-web","story-and-shots","video-production","video-prompt-craft","video-qa"]
+    stale = ["muse-google-veo-web"]
     for name in set(old) | set(stale):
         target = SKILLS / name
         if target.is_dir():
