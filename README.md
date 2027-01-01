@@ -1,10 +1,18 @@
 # ultimate-muse-skills
 
-Install once, then just ask.
+**Install once. Then just ask.**
 
-One master skill that gives your agent research, writing,
-coding help, planning, meetings, data cleanup, video making,
-and the good sense to check before it installs anything.
+70 curated skills and one master skill that picks the right
+one from context. Research, writing, design, code, video,
+planning, documents and everyday work, plus the good sense
+to check before installing anything.
+
+Other packs brag about thousands of skills nobody read. We
+would rather ship 70 we actually checked: no cookies, no
+funnels, no copied prompts, versions pinned, updates
+reviewed before they reach you.
+
+Website: https://ultimate-muse-skills.vercel.app
 
 ## Why this exists
 
