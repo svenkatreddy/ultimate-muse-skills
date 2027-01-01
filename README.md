@@ -91,13 +91,28 @@ Full worked examples, with what happens next, are in
 
 ## What is inside
 
-26 skills in five groups:
+70 skills in ten groups:
 
 - **Research**: x-research, web-reach, active-learning
 - **Work**: human-writing, plan-first, meeting-actions,
   data-cleanup, prompt-library
 - **Code**: code-review, debugging
-- **Skills**: skill-scout, skill-manager, skill-doctor
+- **Design**: canvas-design, ui-ux-design, threejs-web,
+  gif-maker, web-assets, shadcn-ui, web-artifacts
+- **Planning**: planning-interview, spec-and-tickets, handoff,
+  brainstorming, decision-making
+- **Documents**: pdf-toolkit, slide-deck, spreadsheet-builder,
+  fact-check, research-report, translation, summarizer
+- **Building**: test-driven-development, browser-testing,
+  docs-context, git-workflow, api-design, database-design,
+  security-review, performance-tuning, accessibility-check,
+  mcp-builder
+- **Growth and life**: seo-audit, analytics-setup,
+  marketing-copy, social-content, email-writing, resume-builder,
+  interview-prep, study-tutor, meal-planning, travel-planning,
+  budget-planning, image-prompting, logo-design, algorithmic-art
+- **Skills**: skill-scout, skill-manager, skill-doctor,
+  skill-creator
 - **Video**: twelve skills from story to export, including
   muse-video-2 and Veo through Google Flow
 
@@ -113,7 +128,7 @@ Say what failed. Write like a human. Test before claiming.
 Video skills are not copied into this repo. They come from
 the universal-video-skills npm package, locked to an exact
 version in `package.json`, and get synced in at test and
-release time. The published package contains all 26 skills.
+release time. The published package contains all 70 skills.
 Dependabot checks weekly for a newer version and opens a PR.
 To update by hand, run `python3 scripts/update_video.py`.
 Review the version bump before merging. Installs always get

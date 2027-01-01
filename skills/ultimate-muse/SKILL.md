@@ -28,7 +28,62 @@ Code:
 - Reviewing a PR or checking its comments: `../code-review/SKILL.md`
 - Something is broken: `../debugging/SKILL.md`
 
+Design and building:
+- Poster, cover, social card, artwork file: `../canvas-design/SKILL.md`
+- Interface direction, palette, type, template look:
+  `../ui-ux-design/SKILL.md`
+- Interactive 3D on a web page: `../threejs-web/SKILL.md`
+- Small looping GIF: `../gif-maker/SKILL.md`
+- Favicons, app icons, social previews: `../web-assets/SKILL.md`
+- React components with shadcn/ui: `../shadcn-ui/SKILL.md`
+- Calculator, demo, one-file web tool: `../web-artifacts/SKILL.md`
+
+Planning and decisions:
+- Vague or big request, interview first: `../planning-interview/SKILL.md`
+- Spec and tickets: `../spec-and-tickets/SKILL.md`
+- Passing work on: `../handoff/SKILL.md`
+- Options before judging: `../brainstorming/SKILL.md`
+- Expensive-to-reverse choice: `../decision-making/SKILL.md`
+
+Documents and data:
+- PDFs: `../pdf-toolkit/SKILL.md`
+- Presentations: `../slide-deck/SKILL.md`
+- Spreadsheets: `../spreadsheet-builder/SKILL.md`
+- Verify a claim: `../fact-check/SKILL.md`
+- Research into a report: `../research-report/SKILL.md`
+- Translate: `../translation/SKILL.md`
+- Summarize: `../summarizer/SKILL.md`
+
+Building software:
+- Tests first: `../test-driven-development/SKILL.md`
+- Real-browser testing: `../browser-testing/SKILL.md`
+- Current library docs: `../docs-context/SKILL.md`
+- Git without drama: `../git-workflow/SKILL.md`
+- API design: `../api-design/SKILL.md`
+- Database design: `../database-design/SKILL.md`
+- Security review: `../security-review/SKILL.md`
+- Speed: `../performance-tuning/SKILL.md`
+- Accessibility: `../accessibility-check/SKILL.md`
+- MCP servers: `../mcp-builder/SKILL.md`
+
+Growth and life:
+- Search audit: `../seo-audit/SKILL.md`
+- Analytics: `../analytics-setup/SKILL.md`
+- Marketing copy: `../marketing-copy/SKILL.md`
+- Social posts: `../social-content/SKILL.md`
+- Email: `../email-writing/SKILL.md`
+- Resume: `../resume-builder/SKILL.md`
+- Interview prep: `../interview-prep/SKILL.md`
+- Learning: `../study-tutor/SKILL.md`
+- Meals: `../meal-planning/SKILL.md`
+- Travel: `../travel-planning/SKILL.md`
+- Budget: `../budget-planning/SKILL.md`
+- Image prompts: `../image-prompting/SKILL.md`
+- Logo: `../logo-design/SKILL.md`
+- Generative art: `../algorithmic-art/SKILL.md`
+
 Skills themselves:
+- Creating a new skill: `../skill-creator/SKILL.md`
 - Finding a skill, or auditing one before it installs:
   `../skill-scout/SKILL.md`
 - What skills are installed, what overlaps: `../skill-manager/SKILL.md`
