@@ -14,8 +14,10 @@ The components are yours once copied in. Theme them like it.
   house setup, do not start a second one.
 - Add components one need at a time. A folder of forty unused
   components is dead code with good branding.
-- Theme through the CSS variables: background, foreground,
-  primary, radius. One accent, real contrast, dark mode
+- Theme through the full semantic token set the installed
+  components use: background, foreground, card, popover,
+  primary, secondary, muted, accent, destructive, border,
+  input, ring and radius, in both modes. One accent, real contrast, dark mode
   checked, not assumed.
 - The default look is a starting point, not the design. Pair
   with ui-ux-design direction so the product does not look

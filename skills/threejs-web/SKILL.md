@@ -13,7 +13,8 @@ moving through the thing teaches something a picture cannot.
 - Pin the Three.js version exact. The API moves, examples rot.
 - Budget first: polygon count, texture size, frame rate on a
   mid phone, not a desktop GPU. Compress textures, reuse
-  geometry, dispose what you remove.
+  geometry. Removing an object frees nothing: dispose its
+geometry, materials and textures explicitly.
 - Lighting makes or breaks it. One key light, soft fill, an
   environment map for reflections. Flat light, flat product.
 - Controls with limits: orbit range, zoom range, damping.

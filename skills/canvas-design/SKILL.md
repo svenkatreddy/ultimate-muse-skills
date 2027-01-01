@@ -18,7 +18,8 @@ the room, or in a feed full of louder things.
   the licence before using a font in anything public.
 - Real contrast. Text over images needs a scrim or a solid
   panel, tested at small size, not just full screen.
-- Export at the size it will be seen, plus a 2x version. Name
+- Export at the size it will be seen. For print, size from
+the physical dimensions and target DPI, not screen pixels. Name
   files for what they are, not final-v3-real.
 - Look at the render. Screenshot it, shrink it, check nothing
   is squeezed, clipped or unreadable on a phone.

@@ -18,10 +18,10 @@ clean.
   fine in chat. Crop to the action, cut dead frames.
 - Palette matters. Fewer colors, dithering only when gradients
   band. Text needs contrast at final size.
-- Frame rate 12 to 15 is plenty for most loops. 24 doubles the
-  size for smoothness nobody sees.
-- Check the actual file: size, loop, first frame. The first
-  frame is the thumbnail everywhere.
+- Frame rate 12 to 15 is plenty for most loops. 24 can grow the
+  file a lot for smoothness nobody sees.
+- Check the actual file: size, loop, first frame. The first frame is the common preview default, verify it
+  on each platform it ships to.
 
 ## Process
 
