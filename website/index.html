@@ -30,7 +30,23 @@ footer{padding:40px 0 60px;color:#8fa0b5;text-align:center}
 a{color:#2dd4bf}
 @media (max-width:640px){.hero{padding:40px 0 24px}code.cmd{font-size:.85rem;width:100%}button{width:100%}}
 @media (prefers-reduced-motion:no-preference){img.heroimg{animation:zoom 14s ease-in-out infinite alternate}@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.03)}}}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(11,14,20,.85);backdrop-filter:blur(12px);border-bottom:1px solid #232d42}
+.navin{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;gap:16px;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.08em;color:#eef2f7;text-decoration:none;font-size:1.05rem}.logo span{color:#f5c451;margin-left:6px}
+.links{display:flex;gap:18px;flex-wrap:wrap}.links a{color:#b8c2d1;text-decoration:none;font-weight:600}.links a:hover{color:#2dd4bf}.links .gh{background:#f5c451;color:#14100a;padding:6px 14px;border-radius:999px}
+.ticker{overflow:hidden;background:linear-gradient(90deg,#f5c451,#2dd4bf);color:#10131a;font-weight:800;letter-spacing:.06em;padding:8px 0;white-space:nowrap}
+.track{display:inline-block;animation:tick 28s linear infinite}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero h1{animation:rise .9s ease both}.sub{animation:rise .9s .15s ease both}.install{animation:rise .9s .3s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.card{transition:transform .25s ease,border-color .25s ease}.card:hover{transform:translateY(-6px);border-color:#f5c451}
+.ask{transition:transform .2s ease}.ask:hover{transform:translateX(8px)}
+section{animation:rise .8s ease both}
+@media (prefers-reduced-motion:reduce){.track,.hero h1,.sub,.install,section{animation:none}}
 </style></head><body>
+<nav><div class="wrap navin"><a class="logo" href="#">ULTIMATE<span>MUSE</span></a><div class="links"><a href="#why">Why</a><a href="#try">Try saying</a><a href="#inside">70 skills</a><a href="#rules">Rules</a><a class="gh" href="https://github.com/svenkatreddy/ultimate-muse-skills">GitHub</a></div></div></nav>
+<div class="ticker"><div class="track">70 SKILLS · INSTALL ONCE · JUST ASK · NO COOKIES · NO FUNNELS · PINNED VERSIONS · REVIEWED UPDATES · 70 SKILLS · INSTALL ONCE · JUST ASK · NO COOKIES · NO FUNNELS · PINNED VERSIONS · REVIEWED UPDATES ·&nbsp;</div></div>
 <div class="wrap">
 <header class="hero">
 <h1>Install once.<br><span>Then just ask.</span></h1>
@@ -39,10 +55,10 @@ a{color:#2dd4bf}
 <div class="badges"><span><b>70</b> skills</span><span><b>1</b> install</span><span><b>0</b> cookies</span><span><b>MIT</b> licence</span></div>
 <img class="heroimg" src="hero.webp" alt="A master key of light unlocking seventy skill icons">
 </header>
-<section><h2>Why this exists</h2>
+<section id="why"><h2>Why this exists</h2>
 <p>Every day a new skill shows up. Some are great. Some are a marketing funnel with a SKILL.md attached. Some ask for your cookies. Some were good last month and quietly went bad.</p>
 <p>So we do the keeping-up job. We curate: read them, cut the bad parts, pin the versions, and decide what gets added, updated or removed. You install once and ask for what you want. Which skill does it, and whether it is still safe this week, is on us.</p></section>
-<section><h2>Try saying</h2>
+<section id="try"><h2>Try saying</h2>
 <div class="ask">"Check this post out. Anything worth stealing?"</div>
 <div class="ask">"Someone sent me this skill. Install it if it is good, tell me why if it is not."</div>
 <div class="ask">"Make a 30 second vertical clip. A courier crosses a night market in the rain."</div>
@@ -50,7 +66,7 @@ a{color:#2dd4bf}
 <div class="ask">"Turn these meeting notes into decisions and actions with owners and dates."</div>
 <div class="ask">"Design a poster for our launch. One message, readable from across the room."</div>
 </section>
-<section><h2>What is inside</h2><div class="grid">
+<section id="inside"><h2>What is inside</h2><div class="grid">
 <div class="card"><h3>Research</h3><p>X, GitHub, YouTube, Reddit and the public web, read-only first, links not vibes.</p></div>
 <div class="card"><h3>Design studio</h3><p>Posters, UI direction, Three.js, GIFs, icons, shadcn, one-file web tools.</p></div>
 <div class="card"><h3>Video</h3><p>Twelve skills from story to export, Muse Video 2 and Veo, HyperFrames for motion graphics.</p></div>
@@ -60,7 +76,7 @@ a{color:#2dd4bf}
 <div class="card"><h3>Writing</h3><p>Plain human words for READMEs, posts, email and marketing copy that does not lie.</p></div>
 <div class="card"><h3>Skills handled</h3><p>Scout, audit, inventory and health-check skills before they touch your setup.</p></div>
 </div></section>
-<section><h2>The rules</h2>
+<section id="rules"><h2>The rules</h2>
 <p>Read-only first. No cookies by default. Audit before install. Say what failed. Write like a human. Test before claiming.</p>
 <p>Other packs brag about thousands of skills nobody read. We would rather ship 70 we actually checked.</p></section>
 <footer>Ultimate Muse Skills · <a href="https://github.com/svenkatreddy/ultimate-muse-skills">GitHub</a> · <a href="https://www.npmjs.com/package/ultimate-muse-skills">npm</a></footer>
