@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultimate Muse Skills - Install once, then just ask</title>
+<meta name="description" content="70 curated skills for Muse and other agents. Research, writing, design, code, video and everyday work. Install once, the master skill picks the right one.">
+<meta property="og:title" content="Ultimate Muse Skills">
+<meta property="og:description" content="70 curated skills. Install once, then just ask.">
+<meta property="og:image" content="hero.webp">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0e14;color:#eef2f7;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.hero{padding:64px 0 40px;text-align:center}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.05;margin:0 0 16px}
+h1 span{background:linear-gradient(90deg,#f5c451,#2dd4bf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(1.05rem,2.5vw,1.35rem);color:#b8c2d1;max-width:720px;margin:0 auto 28px}
+img.heroimg{width:100%;height:auto;border-radius:18px;display:block;margin:32px 0;box-shadow:0 24px 80px rgba(0,0,0,.5)}
+.install{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:stretch}
+code.cmd{background:#151b28;border:1px solid #2a3448;border-radius:12px;padding:14px 18px;font-size:1rem;overflow-x:auto;max-width:100%}
+button{background:#f5c451;color:#14100a;border:0;border-radius:12px;padding:14px 22px;font-weight:700;cursor:pointer;font-size:1rem}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0;color:#9fb0c3}
+.badges b{color:#eef2f7}
+section{padding:44px 0}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#121826;border:1px solid #232d42;border-radius:16px;padding:20px}
+.card h3{margin:0 0 8px;color:#f5c451}
+.card p{margin:0;color:#b8c2d1}
+.ask{background:#121826;border-left:4px solid #2dd4bf;border-radius:10px;padding:14px 18px;margin:12px 0;color:#dbe4f0}
+footer{padding:40px 0 60px;color:#8fa0b5;text-align:center}
+a{color:#2dd4bf}
+@media (max-width:640px){.hero{padding:40px 0 24px}code.cmd{font-size:.85rem;width:100%}button{width:100%}}
+@media (prefers-reduced-motion:no-preference){img.heroimg{animation:zoom 14s ease-in-out infinite alternate}@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.03)}}}
+</style></head><body>
+<div class="wrap">
+<header class="hero">
+<h1>Install once.<br><span>Then just ask.</span></h1>
+<p class="sub">70 curated skills for Muse and other agents. Research, writing, design, code, video, planning and everyday work, with one master skill that picks the right one from context.</p>
+<div class="install"><code class="cmd" id="cmd">npx skills add svenkatreddy/ultimate-muse-skills</code><button onclick="navigator.clipboard.writeText(document.getElementById('cmd').textContent);this.textContent='Copied'">Copy</button></div>
+<div class="badges"><span><b>70</b> skills</span><span><b>1</b> install</span><span><b>0</b> cookies</span><span><b>MIT</b> licence</span></div>
+<img class="heroimg" src="hero.webp" alt="A master key of light unlocking seventy skill icons">
+</header>
+<section><h2>Why this exists</h2>
+<p>Every day a new skill shows up. Some are great. Some are a marketing funnel with a SKILL.md attached. Some ask for your cookies. Some were good last month and quietly went bad.</p>
+<p>So we do the keeping-up job. We curate: read them, cut the bad parts, pin the versions, and decide what gets added, updated or removed. You install once and ask for what you want. Which skill does it, and whether it is still safe this week, is on us.</p></section>
+<section><h2>Try saying</h2>
+<div class="ask">"Check this post out. Anything worth stealing?"</div>
+<div class="ask">"Someone sent me this skill. Install it if it is good, tell me why if it is not."</div>
+<div class="ask">"Make a 30 second vertical clip. A courier crosses a night market in the rain."</div>
+<div class="ask">"This export fails every Friday. Find the real cause, not a workaround."</div>
+<div class="ask">"Turn these meeting notes into decisions and actions with owners and dates."</div>
+<div class="ask">"Design a poster for our launch. One message, readable from across the room."</div>
+</section>
+<section><h2>What is inside</h2><div class="grid">
+<div class="card"><h3>Research</h3><p>X, GitHub, YouTube, Reddit and the public web, read-only first, links not vibes.</p></div>
+<div class="card"><h3>Design studio</h3><p>Posters, UI direction, Three.js, GIFs, icons, shadcn, one-file web tools.</p></div>
+<div class="card"><h3>Video</h3><p>Twelve skills from story to export, Muse Video 2 and Veo, HyperFrames for motion graphics.</p></div>
+<div class="card"><h3>Building software</h3><p>Tests first, browser testing, API and database design, security review, performance.</p></div>
+<div class="card"><h3>Documents</h3><p>PDFs, slide decks, spreadsheets, fact-checking, translation, summaries.</p></div>
+<div class="card"><h3>Everyday life</h3><p>Planning, budgets, travel, meals, resumes, interviews, learning.</p></div>
+<div class="card"><h3>Writing</h3><p>Plain human words for READMEs, posts, email and marketing copy that does not lie.</p></div>
+<div class="card"><h3>Skills handled</h3><p>Scout, audit, inventory and health-check skills before they touch your setup.</p></div>
+</div></section>
+<section><h2>The rules</h2>
+<p>Read-only first. No cookies by default. Audit before install. Say what failed. Write like a human. Test before claiming.</p>
+<p>Other packs brag about thousands of skills nobody read. We would rather ship 70 we actually checked.</p></section>
+<footer>Ultimate Muse Skills · <a href="https://github.com/svenkatreddy/ultimate-muse-skills">GitHub</a> · <a href="https://www.npmjs.com/package/ultimate-muse-skills">npm</a></footer>
+</div></body></html>
