@@ -16,7 +16,7 @@ python3 - "$TMP/inventory.json" <<'PY' || fail "inventory count"
 import json, sys
 data = json.load(open(sys.argv[1]))
 names = {s["name"] for s in data["skills"]}
-assert data["count"] == 70, data["count"]
+assert data["count"] == 73, data["count"]
 assert {"ultimate-muse","x-research","web-reach","active-learning","skill-scout","prompt-library","skill-manager","skill-doctor","video-production"} <= names, names
 PY
 pass "inventory"

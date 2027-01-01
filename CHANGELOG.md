@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0
+
+- Three more from the trending boards: codebase-architecture,
+  issue-triage, react-best-practices. 73 skills total.
+
 ## 1.0.0
 
 - Thirty-seven more skills chosen from what people actually

@@ -65,6 +65,9 @@ Building software:
 - Speed: `../performance-tuning/SKILL.md`
 - Accessibility: `../accessibility-check/SKILL.md`
 - MCP servers: `../mcp-builder/SKILL.md`
+- Codebase shape and refactors: `../codebase-architecture/SKILL.md`
+- Issue backlog: `../issue-triage/SKILL.md`
+- React performance and structure: `../react-best-practices/SKILL.md`
 
 Growth and life:
 - Search audit: `../seo-audit/SKILL.md`

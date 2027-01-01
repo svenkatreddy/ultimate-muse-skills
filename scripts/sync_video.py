@@ -13,7 +13,7 @@ what it copied in video-sync.json.
 The copy is gitignored. This repo depends on the package, it
 does not re-publish its files as its own. Test and release
 workflows run this sync so the published package contains
-all 70 skills at the locked version.
+all 73 skills at the locked version.
 """
 
 import json

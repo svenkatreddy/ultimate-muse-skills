@@ -29,7 +29,7 @@
     "type": "git",
     "url": "https://github.com/svenkatreddy/ultimate-muse-skills.git"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "dependencies": {
     "universal-video-skills": "0.4.0"
   },

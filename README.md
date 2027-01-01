@@ -2,13 +2,13 @@
 
 **Install once. Then just ask.**
 
-70 curated skills and one master skill that picks the right
+73 curated skills and one master skill that picks the right
 one from context. Research, writing, design, code, video,
 planning, documents and everyday work, plus the good sense
 to check before installing anything.
 
 Other packs brag about thousands of skills nobody read. We
-would rather ship 70 we actually checked: no cookies, no
+would rather ship 73 we actually checked: no cookies, no
 funnels, no copied prompts, versions pinned, updates
 reviewed before they reach you.
 
@@ -99,7 +99,7 @@ Full worked examples, with what happens next, are in
 
 ## What is inside
 
-70 skills in ten groups:
+73 skills in ten groups:
 
 - **Research**: x-research, web-reach, active-learning
 - **Work**: human-writing, plan-first, meeting-actions,
@@ -136,7 +136,7 @@ Say what failed. Write like a human. Test before claiming.
 Video skills are not copied into this repo. They come from
 the universal-video-skills npm package, locked to an exact
 version in `package.json`, and get synced in at test and
-release time. The published package contains all 70 skills.
+release time. The published package contains all 73 skills.
 Dependabot checks weekly for a newer version and opens a PR.
 To update by hand, run `python3 scripts/update_video.py`.
 Review the version bump before merging. Installs always get
